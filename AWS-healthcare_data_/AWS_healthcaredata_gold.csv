@@ -1,0 +1,301 @@
+provider_id,hospital_name,address,state,hospital_ownership,hospital_type,emergency_services
+450698,"Lamb Healthcare Center","1500 S SUNSET",TX,"Government - Local","Acute Care Hospitals",TRUE
+670059,"St Lukes Lakeside Hospital","17400 ST LUKES WAY",TX,"Voluntary non-profit - Other","Acute Care Hospitals",TRUE
+520059,"Aurora Memorial Hospital Burlington","252 MCHENRY ST",WI,"Voluntary non-profit - Private","Acute Care Hospitals",TRUE
+521310,"Hshs St Clare Memorial Hospital","855 S MAIN ST",WI,"Voluntary non-profit - Private","Critical Access Hospitals",TRUE
+530014,"Cheyenne Regional Medical Center","214 EAST 23RD STREET",WY,"Voluntary non-profit - Other","Acute Care Hospitals",TRUE
+511311,"Hampshire Memorial Hospital","363 SUNRISE BOULEVARD",WV,"Voluntary non-profit - Private","Critical Access Hospitals",TRUE
+451335,"Muenster Memorial Hospital","605 N MAPLE STREET",TX,"Government - Hospital District or Authority","Critical Access Hospitals",TRUE
+520035,"Aurora Sheboygan Memorial Medical Ctr","2629 N 7TH ST",WI,"Voluntary non-profit - Private","Acute Care Hospitals",TRUE
+450820,"Houston Methodist Sugarland Hospital","16655 SOUTHWEST FREEWAY",TX,"Voluntary non-profit - Private","Acute Care Hospitals",TRUE
+450539,"Covenant Hospital Plainview","2601 DIMMITT RD",TX,"Voluntary non-profit - Private","Acute Care Hospitals",TRUE
+670056,"Seton Medical Center Hays","6001 KYLE PKWY",TX,"Voluntary non-profit - Private","Acute Care Hospitals",TRUE
+450580,"Timberlands Hospital","1100 E LOOP 304",TX,"Government - Hospital District or Authority","Acute Care Hospitals",TRUE
+501303,"Willapa Harbor Hospital","800 ALDER STREET",WA,"Government - Hospital District or Authority","Critical Access Hospitals",TRUE
+471301,"Gifford Medical Center","44 SOUTH MAIN STREET",VT,"Voluntary non-profit - Private","Critical Access Hospitals",TRUE
+451319,"Mother Frances Hospital Jacksonville","2026 S JACKSON STREET",TX,"Voluntary non-profit - Private","Critical Access Hospitals",TRUE
+450690,"University Of Texas Health Science Center At Tyler","11937 US HIGHWAY 271",TX,"Government - State","Acute Care Hospitals",TRUE
+493301,"Childrens Hospital Of The Kings Daughters Inc","601 CHILDRENS LANE",VA,"Voluntary non-profit - Private",Childrens,TRUE
+520136,"Wheaton Franciscan - St Joseph","5000 W CHAMBERS ST",WI,"Voluntary non-profit - Church","Acute Care Hospitals",TRUE
+450709,"Houston Methodist St John Hospital","18300 ST JOHN DRIVE",TX,"Voluntary non-profit - Private","Acute Care Hospitals",TRUE
+450659,"Park Plaza Hospital","1313 HERMANN DR",TX,Proprietary,"Acute Care Hospitals",TRUE
+450340,"San Angelo Community Medical Center","3501 KNICKERBOCKER ROAD",TX,Proprietary,"Acute Care Hospitals",TRUE
+450694,"El Campo Memorial Hospital","303 SANDY CORNER RD",TX,"Voluntary non-profit - Private","Acute Care Hospitals",TRUE
+510023,"Weirton Medical Center","601 COLLIERS WAY",WV,"Government - Local","Acute Care Hospitals",TRUE
+490097,"Southern Virginia Regional Medical Center","727 NORTH MAIN STREET",VA,Proprietary,"Acute Care Hospitals",TRUE
+670053,"St Luke's Sugar Land Hospital","1317 LAKE POINTE PARKWAY",TX,"Voluntary non-profit - Other","Acute Care Hospitals",TRUE
+501304,"Summit Pacific Medical Center-swing Bed Unit","600 EAST MAIN STREET",WA,"Government - Hospital District or Authority","Critical Access Hospitals",TRUE
+500001,"Northwest Hospital","1550 NORTH 115TH STREET",WA,"Voluntary non-profit - Other","Acute Care Hospitals",TRUE
+450840,"Texas Health Presbyterian Hospital Allen","1105 CENTRAL EXPRESSWAY NORTH",TX,"Government - Federal","Acute Care Hospitals",TRUE
+520034,"Aurora Medical Ctr Manitowoc County","5000 MEMORIAL DRIVE",WI,"Voluntary non-profit - Private","Acute Care Hospitals",TRUE
+450847,"Memorial Hermann Katy Hospital","23900 KATY FREEWAY",TX,"Voluntary non-profit - Private","Acute Care Hospitals",TRUE
+450702,"Longview Regional Medical Center","2901 N FOURTH ST",TX,Proprietary,"Acute Care Hospitals",TRUE
+520087,"Gundersen Lutheran Medical Center","1910 SOUTH AVE",WI,"Voluntary non-profit - Private","Acute Care Hospitals",TRUE
+531312,"West Park Hospital District","707 SHERIDAN AVENUE",WY,"Government - Hospital District or Authority","Critical Access Hospitals",TRUE
+450672,"Plaza Medical Center Of Fort Worth","900 EIGHTH AVENUE",TX,Proprietary,"Acute Care Hospitals",TRUE
+521317,"Calumet Medical Center","614 MEMORIAL DRIVE",WI,"Voluntary non-profit - Private","Critical Access Hospitals",TRUE
+450465,"Matagorda Regional Medical Center","104 7TH STREET",TX,"Government - Hospital District or Authority","Acute Care Hospitals",TRUE
+510030,"Davis Medical Center","812 GORMAN AVENUE",WV,"Voluntary non-profit - Private","Acute Care Hospitals",TRUE
+451324,"Lillian M Hudspeth Memorial Hospital","308 HUDSPETH",TX,"Government - Hospital District or Authority","Critical Access Hospitals",TRUE
+521320,"Tomah Memorial Hospital","321 BUTTS AVE",WI,"Voluntary non-profit - Private","Critical Access Hospitals",TRUE
+521312,"Memorial Hospital Of Lafayette County","800 CLAY ST",WI,"Government - Local","Critical Access Hospitals",TRUE
+521316,"Gundersen Tri-county Hospital And Clinics","18601 LINCOLN ST",WI,"Voluntary non-profit - Private","Critical Access Hospitals",TRUE
+501312,"Prosser Memorial Hospital","723 MEMORIAL STREET",WA,"Government - Hospital District or Authority","Critical Access Hospitals",TRUE
+461310,"Blue Mountain Hospital","802 SOUTH 200 WEST",UT,"Voluntary non-profit - Private","Critical Access Hospitals",TRUE
+490018,"Augusta Health","78 MEDICAL CENTER DRIVE",VA,"Voluntary non-profit - Private","Acute Care Hospitals",TRUE
+451347,"Coleman County Medical Center Company","310 SOUTH PECOS STREET",TX,"Government - Hospital District or Authority","Critical Access Hospitals",TRUE
+490089,"Carilion Franklin Memorial Hospital","180 FLOYD AVENUE",VA,"Voluntary non-profit - Private","Acute Care Hospitals",TRUE
+520193,"Aurora Baycare Medical Ctr","2845 GREENBRIER RD",WI,Proprietary,"Acute Care Hospitals",TRUE
+670078,"Baptist Emergency Hospital","16088 SAN PEDRO",TX,Proprietary,"Acute Care Hospitals",TRUE
+451384,"Cogdell Memorial Hospital","1700 COGDELL BLVD",TX,"Government - Hospital District or Authority","Critical Access Hospitals",TRUE
+670069,"Methodist Mckinney Hospital","8000 W ELDORADO PKWY",TX,Proprietary,"Acute Care Hospitals",TRUE
+531309,"North Big Horn Hospital District","1115 LANE 12",WY,"Government - Hospital District or Authority","Critical Access Hospitals",TRUE
+450347,"Huntsville Memorial Hospital","110 MEMORIAL HOSPITAL DRIVE",TX,"Voluntary non-profit - Private","Acute Care Hospitals",TRUE
+450508,"Memorial Hospital","224 E SECOND STREET",TX,"Government - Hospital District or Authority","Acute Care Hospitals",TRUE
+451358,"Memorial Hospital","224 E SECOND STREET",TX,"Government - Hospital District or Authority","Critical Access Hospitals",TRUE
+451386,"Memorial Hospital","224 E SECOND STREET",TX,"Government - Hospital District or Authority","Critical Access Hospitals",TRUE
+531313,"Star Valley Medical Center","901 ADAMS STREET",WY,"Government - Hospital District or Authority","Critical Access Hospitals",TRUE
+670098,"Resolute Health Hospital","555 CREEKSIDE XING",TX,Proprietary,"Acute Care Hospitals",TRUE
+450747,"Palestine Regional Medical Center","2900 S LOOP 256",TX,Proprietary,"Acute Care Hospitals",TRUE
+470012,"Southwestern Vermont Medical Center","100 HOSPITAL DRIVE",VT,"Voluntary non-profit - Private","Acute Care Hospitals",TRUE
+500079,"Multicare Good Samaritan Hospital","401 15TH AVENUE SE",WA,"Voluntary non-profit - Private","Acute Care Hospitals",TRUE
+490044,"Sentara Obici Hospital","2800 GODWIN BOULEVARD",VA,"Voluntary non-profit - Other","Acute Care Hospitals",TRUE
+451367,"East Texas Medical Center Pittsburg","2701 US HWY 271 N",TX,"Voluntary non-profit - Other","Critical Access Hospitals",TRUE
+450488,"Allegiance Specialty Hospital Of Kilgore","1612 SOUTH HENDERSON BLVD",TX,Proprietary,"Acute Care Hospitals",TRUE
+531316,"Memorial Hospital Of Carbon County","2221 WEST ELM STREET",WY,"Government - Local","Critical Access Hospitals",TRUE
+450462,"Texas Health Presbyterian Hospital  Dallas","8200 WALNUT HILL LANE",TX,"Voluntary non-profit - Private","Acute Care Hospitals",TRUE
+500072,"Olympic Medical Center","939 CAROLINE ST",WA,"Government - Local","Acute Care Hospitals",TRUE
+670103,"Medical City Alliance","3101 NORTH TARRANT PARKWAY",TX,"Voluntary non-profit - Private","Acute Care Hospitals",TRUE
+520019,"Ministry Saint Marys Hospital","2251 NORTH SHORE DR",WI,"Voluntary non-profit - Private","Acute Care Hospitals",TRUE
+461304,"Central Valley Medical Center - Cah","48 WEST 1500 NORTH",UT,"Voluntary non-profit - Private","Critical Access Hospitals",TRUE
+490005,"Winchester Medical Center","1840 AMHERST ST",VA,"Voluntary non-profit - Private","Acute Care Hospitals",TRUE
+670068,"Texas Health Presbyterian Hospital Flower Mound","4400 LONG PRAIRIE ROAD",TX,Proprietary,"Acute Care Hospitals",TRUE
+450848,"Memorial Hermann Sugar Land Hospital","17500 W GRAND PARKWAY SOUTH",TX,"Voluntary non-profit - Private","Acute Care Hospitals",TRUE
+450243,"Hamlin Memorial Hospital","632 N W SECOND STREET",TX,"Government - Hospital District or Authority","Acute Care Hospitals",TRUE
+521303,"Thedacare Medical Center - Wild Rose Inc","601 GROVE AVE",WI,"Voluntary non-profit - Private","Critical Access Hospitals",TRUE
+450893,"The Heart Hospital Baylor Denton","2801 SOUTH MAYHILL ROAD",TX,Physician,"Acute Care Hospitals",TRUE
+521356,"Bellin Health Oconto Hospital","820 ARBUTUS AVE",WI,"Voluntary non-profit - Private","Critical Access Hospitals",TRUE
+520138,"Aurora St Lukes Medical Center","2900 W OKLAHOMA AVE",WI,"Voluntary non-profit - Private","Acute Care Hospitals",TRUE
+450639,"Texas Health Harris Methodist Hurst-euless-bedford","1600 HOSPITAL PARKWAY",TX,"Voluntary non-profit - Private","Acute Care Hospitals",TRUE
+461301,"Fillmore Community Hospital","674 SOUTH HIGHWAY 99",UT,"Voluntary non-profit - Private","Critical Access Hospitals",TRUE
+460052,"Timpanogos Regional Hospital","750 WEST 800 NORTH",UT,Proprietary,"Acute Care Hospitals",TRUE
+451339,"Throckmorton County Memorial Hospital","802 N MINTER AVENUE",TX,"Voluntary non-profit - Other","Critical Access Hospitals",TRUE
+500141,"St Francis Community Hospital","34515 9TH AVENUE SOUTH",WA,"Voluntary non-profit - Church","Acute Care Hospitals",TRUE
+450716,"Cypress Fairbanks Medical Center","10655 STEEPLETOP DRIVE",TX,Proprietary,"Acute Care Hospitals",TRUE
+511304,"Sistersville General Hospital","314 SOUTH WELLS STREET",WV,"Government - Local","Critical Access Hospitals",TRUE
+511315,"Potomac Valley Hospital","100 PIN OAK LANE",WV,"Voluntary non-profit - Private","Critical Access Hospitals",TRUE
+490094,"Bon Secours Richmond Community Hospital","1500 N 28TH STREET",VA,"Voluntary non-profit - Private","Acute Care Hospitals",TRUE
+451301,"Reagan Memorial Hospital","805 NORTH MAIN",TX,"Government - Hospital District or Authority","Critical Access Hospitals",TRUE
+470024,"Northwestern Medical Center Inc","133 FAIRFIELD STREET",VT,"Voluntary non-profit - Other","Acute Care Hospitals",TRUE
+511309,"War Memorial Hospital Inc","1 HEALTHY WAY",WV,"Voluntary non-profit - Private","Critical Access Hospitals",TRUE
+521331,"Burnett Medical Center","257 W ST GEORGE AVE",WI,"Voluntary non-profit - Private","Critical Access Hospitals",TRUE
+520189,"Aurora Medical Ctr Kenosha","10400 75TH ST",WI,"Voluntary non-profit - Private","Acute Care Hospitals",TRUE
+670096,"Bay Area Regional Medical Center, Llc","200 BLOSSOM STREET",TX,Proprietary,"Acute Care Hospitals",TRUE
+520076,"Beaver Dam Community Hospital","707 S UNIVERSITY AVE",WI,"Voluntary non-profit - Private","Acute Care Hospitals",TRUE
+520028,"The Monroe Clinic","2005 5TH STREET",WI,"Voluntary non-profit - Private","Acute Care Hospitals",TRUE
+510070,"Raleigh General Hospital","1710 HARPER ROAD",WV,Proprietary,"Acute Care Hospitals",TRUE
+450130,"Nix Health Care System","414 NAVARRO SUITE 600",TX,Proprietary,"Acute Care Hospitals",TRUE
+490101,"Inova Fair Oaks Hospital","3600 JOSEPH SIEWICK DRIVE",VA,"Voluntary non-profit - Other","Acute Care Hospitals",TRUE
+523302,"Childrens Hospital Of Wisconsin Fox Valley","130 SECOND ST",WI,"Voluntary non-profit - Other",Childrens,TRUE
+450372,"Baylor Scott & White Medical Center- Waxahachie","2400 N INTERSTATE HIGHWAY 35E",TX,"Voluntary non-profit - Private","Acute Care Hospitals",TRUE
+521352,"Upland Hills Health","800 COMPASSION WAY",WI,"Voluntary non-profit - Private","Critical Access Hospitals",TRUE
+450643,"Doctors Hospital Of Laredo","10700 MCPHERSON ROAD",TX,Proprietary,"Acute Care Hospitals",TRUE
+520116,"Watertown Regional Medical Center","125 HOSPITAL DRIVE",WI,"Voluntary non-profit - Private","Acute Care Hospitals",TRUE
+500011,"Highline Medical Center","16251 SYLVESTER ROAD SW",WA,"Voluntary non-profit - Private","Acute Care Hospitals",TRUE
+450565,"Palo Pinto General Hospital","400 SOUTHWEST 25 AVE",TX,"Government - Hospital District or Authority","Acute Care Hospitals",TRUE
+520098,"University Of Wi  Hospitals & Clinics Authority","600 HIGHLAND AVENUE",WI,"Government - Hospital District or Authority","Acute Care Hospitals",TRUE
+450451,"Glen Rose Medical Center","1021 HOLDEN STREET",TX,"Government - Hospital District or Authority","Acute Care Hospitals",TRUE
+530002,"Campbell County Memorial Hospital","501 SOUTH BURMA AVENUE",WY,"Government - Hospital District or Authority","Acute Care Hospitals",TRUE
+450610,"Memorial Hermann Memorial City Medical Center","921 GESSNER",TX,"Voluntary non-profit - Private","Acute Care Hospitals",TRUE
+490113,"Sentara Northern Virginia Medical Center","2300 OPITZ BOULEVARD",VA,"Voluntary non-profit - Private","Acute Care Hospitals",TRUE
+450348,"Falls Community Hospital And Clinic","322 COLEMAN STREET",TX,"Voluntary non-profit - Private","Acute Care Hospitals",TRUE
+490007,"Sentara Norfolk General Hospital","600 GRESHAM DR",VA,"Voluntary non-profit - Other","Acute Care Hospitals",TRUE
+450508,"Memorial Hospital","209 NORTHWEST 8TH STREET",TX,"Government - Hospital District or Authority","Acute Care Hospitals",TRUE
+451358,"Memorial Hospital","209 NORTHWEST 8TH STREET",TX,"Government - Hospital District or Authority","Critical Access Hospitals",TRUE
+451386,"Memorial Hospital","209 NORTHWEST 8TH STREET",TX,"Government - Hospital District or Authority","Critical Access Hospitals",TRUE
+520011,"Lakeview Medical Center","1700 WEST STOUT STREET",WI,"Voluntary non-profit - Private","Acute Care Hospitals",TRUE
+490143,"Riverside Doctors' Hospital Of Williamsburg","1500 COMMONWEALTH AVENUE",VA,"Voluntary non-profit - Private","Acute Care Hospitals",TRUE
+500053,"Kennewick General Hospital","900 SOUTH AUBURN STREET",WA,"Government - Hospital District or Authority","Acute Care Hospitals",TRUE
+500026,"Swedish Edmonds Hospital","21601 76TH AVENUE WEST",WA,"Voluntary non-profit - Private","Acute Care Hospitals",TRUE
+670061,"South Texas Surgical Hospital","6130 PARKWAY DRIVE",TX,Proprietary,"Acute Care Hospitals",TRUE
+450518,"The Medical Center Of Southeast Texas","2555 JIMMY JOHNSON BLVD",TX,Proprietary,"Acute Care Hospitals",TRUE
+450346,"Baptist Beaumont Hospital","3080 COLLEGE STREET",TX,"Voluntary non-profit - Private","Acute Care Hospitals",TRUE
+511301,"Webster County Memorial Hospital","324 MILLER MOUNTAIN DRIVE",WV,"Voluntary non-profit - Private","Critical Access Hospitals",TRUE
+490023,"Fauquier Hospital","500 HOSPITAL DRIVE",VA,"Voluntary non-profit - Private","Acute Care Hospitals",TRUE
+500050,"Peacehealth Southwest Medical Center","400 NE MOTHER JOSEPH PLACE",WA,"Voluntary non-profit - Private","Acute Care Hospitals",TRUE
+520202,"St Clares Hospital Of Weston","3400 MINISTRY PARKWAY",WI,"Voluntary non-profit - Private","Acute Care Hospitals",TRUE
+490069,"Bon Secours Memorial Regional Medical Center","8260 ATLEE ROAD",VA,"Voluntary non-profit - Church","Acute Care Hospitals",TRUE
+450894,"Pine Creek Medical Center Llp","9032 HARRY HINES BLVD",TX,Proprietary,"Acute Care Hospitals",TRUE
+490112,"Cjw Medical Center","7101 JAHNKE ROAD",VA,Proprietary,"Acute Care Hospitals",TRUE
+450831,"Surgery Specialty Hospitals Of America Se Houston","4301 B VISTA",TX,Proprietary,"Acute Care Hospitals",TRUE
+451374,"Baylor Scott & White Medical Center -taylor","305 MALLARD",TX,"Voluntary non-profit - Private","Critical Access Hospitals",TRUE
+531303,"Weston County Health Services","1124 WASHINGTON BOULEVARD",WY,"Government - Hospital District or Authority","Critical Access Hospitals",TRUE
+451334,"Parkview Hospital","901 S SWEETWATER",TX,"Government - Hospital District or Authority","Critical Access Hospitals",TRUE
+461307,"Heber Valley Hospital","1485 SOUTH HIGHWAY 40",UT,"Voluntary non-profit - Private","Critical Access Hospitals",TRUE
+670095,"Emerus Community Hospital","24429 TOMBALL PARKWAY SUITE 100",TX,Proprietary,"Acute Care Hospitals",TRUE
+521326,"Thedacare Medical Center New London","1405 MILL ST",WI,"Voluntary non-profit - Private","Critical Access Hospitals",TRUE
+471303,"Northeastern Vermont Regional Hospital","1315 HOSPITAL DRIVE",VT,"Voluntary non-profit - Private","Critical Access Hospitals",TRUE
+491305,"Shenandoah Memorial Hospital","759 SOUTH MAIN STREET",VA,"Voluntary non-profit - Private","Critical Access Hospitals",TRUE
+490119,"Sentara Princess Anne Hospital","2025 GLENN MITCHELL DRIVE",VA,"Voluntary non-profit - Other","Acute Care Hospitals",TRUE
+490098,"Community Memorial Healthcenter, Inc","125 BUENA VISTA CIRCLE",VA,"Voluntary non-profit - Private","Acute Care Hospitals",TRUE
+521348,"Vernon Memorial Hospital","507 SOUTH MAIN ST",WI,"Voluntary non-profit - Private","Critical Access Hospitals",TRUE
+521311,"Our Lady Of Victory Hospital","1120 PINE ST",WI,"Voluntary non-profit - Other","Critical Access Hospitals",TRUE
+450271,"Wise Regional Health System","609 MEDICAL CENTER DRIVE",TX,"Government - Hospital District or Authority","Acute Care Hospitals",TRUE
+491307,"Page Memorial Hospital, Inc","200 MEMORIAL DRIVE",VA,"Voluntary non-profit - Private","Critical Access Hospitals",TRUE
+453310,"Dell Children's Medical Center Of Central Texas","4900 MUELLER BLVD",TX,"Voluntary non-profit - Private",Childrens,TRUE
+520208,"Ssm Health St Mary's Hospital - Janesville","3400 EAST RACINE STREET",WI,"Voluntary non-profit - Other","Acute Care Hospitals",TRUE
+490013,"Sentara Halifax Regional Hospital","2204 WILBORN AVENUE",VA,"Voluntary non-profit - Private","Acute Care Hospitals",TRUE
+670115,"Cleveland Emergency Hosptial","1017 S TRAVIS AVE",TX,Proprietary,"Acute Care Hospitals",TRUE
+521325,"Flambeau Hospital","98 SHERRY AVE",WI,"Voluntary non-profit - Private","Critical Access Hospitals",TRUE
+450508,"Memorial Hospital","1204 MOUND ST",TX,"Government - Hospital District or Authority","Acute Care Hospitals",TRUE
+451358,"Memorial Hospital","1204 MOUND ST",TX,"Government - Hospital District or Authority","Critical Access Hospitals",TRUE
+451386,"Memorial Hospital","1204 MOUND ST",TX,"Government - Hospital District or Authority","Critical Access Hospitals",TRUE
+450236,"Christus Mother Frances Hospital Sulphur Springs","115 AIRPORT RD",TX,Proprietary,"Acute Care Hospitals",TRUE
+521340,"Mayo Clinic Health System  Red Cedar","2321 STOUT RD",WI,"Voluntary non-profit - Private","Critical Access Hospitals",TRUE
+670107,"Baylor Emergency Medical Center","12500 SOUTH FREEWAY SUITE 100",TX,Proprietary,"Acute Care Hospitals",TRUE
+490136,"Bon Secours St Francis Medical Center","13710 ST FRANCIS BOULEVARD",VA,"Voluntary non-profit - Church","Acute Care Hospitals",TRUE
+670031,"St Luke's Patients Medical Center","4600 EAST SAM HOUSTON PARKWAY SOUTH",TX,Physician,"Acute Care Hospitals",TRUE
+451317,"Refugio County Memorial Hospital","107 SWIFT STREET",TX,"Government - Hospital District or Authority","Critical Access Hospitals",TRUE
+500088,"Valley Medical Center","400 S 43RD ST",WA,"Government - Hospital District or Authority","Acute Care Hospitals",TRUE
+460015,"Logan Regional Hospital","500 EAST 1400 NORTH",UT,"Voluntary non-profit - Private","Acute Care Hospitals",TRUE
+470011,"Brattleboro Memorial Hospital","17 BELMONT AVE",VT,"Voluntary non-profit - Private","Acute Care Hospitals",TRUE
+510007,"St Mary's Medical Center","2900 1ST AVENUE",WV,"Voluntary non-profit - Church","Acute Care Hospitals",TRUE
+670006,"The Hospital At Westlake Medical Center","5656 BEE CAVES ROAD SUITE M302",TX,Proprietary,"Acute Care Hospitals",TRUE
+670118,"First Texas Hospital","9922 LOUETTA RD",TX,Proprietary,"Acute Care Hospitals",TRUE
+520008,"Waukesha Memorial Hospital","725 AMERICAN AVE",WI,"Voluntary non-profit - Private","Acute Care Hospitals",TRUE
+500012,"Yakima Regional Medical And Cardiac Center","110 SOUTH NINTH AVE",WA,Proprietary,"Acute Care Hospitals",TRUE
+450155,"Hereford Regional Medical Center","801 EAST THIRD",TX,"Government - Hospital District or Authority","Acute Care Hospitals",TRUE
+501327,"Whitman Hospital And Medical Center","1200 WEST FAIRVIEW",WA,"Government - Hospital District or Authority","Critical Access Hospitals",TRUE
+490088,"Bedford Memorial Hospital","1613 OAKWOOD STREET",VA,"Voluntary non-profit - Private","Acute Care Hospitals",TRUE
+670102,"Ad Hospital East, Llc","12950 EAST FREEWAY SUITE 100",TX,Proprietary,"Acute Care Hospitals",TRUE
+520083,"Ssm Health St Mary's Hospital - Madison","700 SOUTH PARK ST",WI,"Voluntary non-profit - Private","Acute Care Hospitals",TRUE
+470003,"University Of Vermont Medical Center","111 COLCHESTER AVE",VT,"Voluntary non-profit - Other","Acute Care Hospitals",TRUE
+450754,"Hamilton General Hospital","400 N BROWN BUILDING 1",TX,"Government - Hospital District or Authority","Acute Care Hospitals",TRUE
+500015,"Multicare Auburn Medical Center","202 NORTH DIVISION STREET PLAZA ONE",WA,"Voluntary non-profit - Private","Acute Care Hospitals",TRUE
+451371,"Seton Edgar B Davis Hospital","130 HAYS STREET",TX,"Government - Federal","Critical Access Hospitals",TRUE
+500060,"Cascade Valley Hospital","330 S STILLAGUAMISH AVE",WA,"Government - Hospital District or Authority","Acute Care Hospitals",TRUE
+510006,"United Hospital Center","327 MEDICAL PARK DRIVE",WV,"Voluntary non-profit - Private","Acute Care Hospitals",TRUE
+531308,"Johnson County Healthcare Center","497 WEST LOTT",WY,"Government - Hospital District or Authority","Critical Access Hospitals",TRUE
+500016,"Central Washington Hospital","1201 SOUTH MILLER STREET",WA,"Voluntary non-profit - Private","Acute Care Hospitals",TRUE
+460051,"Jordan Valley Medical Center","3580 WEST 9000 SOUTH",UT,"Voluntary non-profit - Other","Acute Care Hospitals",TRUE
+500150,"Legacy Salmon Creek Medical Center","2211 NE 139TH STREET",WA,"Voluntary non-profit - Private","Acute Care Hospitals",TRUE
+461303,"Sanpete Valley Hospital - Cah","1100 SOUTH MEDICAL DRIVE",UT,"Voluntary non-profit - Private","Critical Access Hospitals",TRUE
+451345,"Crosbyton Clinic Hospital","710 WEST MAIN STREET",TX,"Voluntary non-profit - Private","Critical Access Hospitals",TRUE
+501320,"Quincy Valley Hospital","908 10TH AVENUE SOUTHWEST",WA,"Government - Hospital District or Authority","Critical Access Hospitals",TRUE
+450399,"Brownfield Regional Medical Center","705 EAST FELT STREET",TX,"Government - Hospital District or Authority","Acute Care Hospitals",TRUE
+461300,"Delta Community Hospital","126 SOUTH WHITE SAGE AVENUE",UT,"Voluntary non-profit - Private","Critical Access Hospitals",TRUE
+510077,"Williamson Memorial Hospital","859 ALDERSON STREET",WV,"Voluntary non-profit - Private","Acute Care Hospitals",TRUE
+490093,"Sentara Careplex Hospital","3000 COLISEUM DRIVE",VA,"Voluntary non-profit - Private","Acute Care Hospitals",TRUE
+531310,"Powell Valley Hospital","777 AVENUE H",WY,"Government - Hospital District or Authority","Critical Access Hospitals",TRUE
+460047,"St Mark's Hospital","1200 EAST 3900 SOUTH",UT,"Voluntary non-profit - Other","Acute Care Hospitals",TRUE
+451337,"W J Mangold Memorial Hospital","320 NORTH MAIN",TX,"Government - Hospital District or Authority","Critical Access Hospitals",TRUE
+670067,"Baylor Orthopedic And Spine Hospital At Arlington","707 HIGHLANDER BLVD",TX,Proprietary,"Acute Care Hospitals",TRUE
+520206,"Aurora Medical Center","36500 AURORA DRIVE",WI,"Voluntary non-profit - Private","Acute Care Hospitals",TRUE
+500003,"Skagit Valley Hospital","1415 KINCAID STREET",WA,"Government - Hospital District or Authority","Acute Care Hospitals",TRUE
+450651,"Medical Center Of Plano","3901 W 15TH ST",TX,Proprietary,"Acute Care Hospitals",TRUE
+451351,"Lynn County Hospital District","2600 LOCKWOOD STREET",TX,"Government - Hospital District or Authority","Critical Access Hospitals",TRUE
+500108,"St Joseph Medical Center","1717 SOUTH J STREET",WA,"Voluntary non-profit - Church","Acute Care Hospitals",TRUE
+450222,"Conroe Regional Medical Center","504 MEDICAL CENTER BLVD",TX,Proprietary,"Acute Care Hospitals",TRUE
+461309,"Kane County Hospital","355 NORTH MAIN STREET",UT,"Government - Local","Critical Access Hospitals",TRUE
+450749,"East Texas Medical Center Trinity","317 PROSPECT DRPO BOX 3169",TX,"Voluntary non-profit - Private","Acute Care Hospitals",TRUE
+500007,"Island Hospital","1211  24TH STREET",WA,"Government - Hospital District or Authority","Acute Care Hospitals",TRUE
+520017,"St Josephs Hospital","2661 COUNTY HWY I",WI,"Voluntary non-profit - Church","Acute Care Hospitals",TRUE
+453313,"El Paso Children's Hospital","4845 ALAMEDA AVENUE",TX,"Voluntary non-profit - Private",Childrens,TRUE
+450654,"Starr County Memorial Hospital","128  N FM RD 3167",TX,"Government - Hospital District or Authority","Acute Care Hospitals",TRUE
+520088,"St Agnes Hospital","430 E DIVISION ST",WI,"Voluntary non-profit - Private","Acute Care Hospitals",TRUE
+450162,"Grace Medical Center","2412 50TH ST",TX,Proprietary,"Acute Care Hospitals",TRUE
+450128,"Knapp Medical Center","1401 EAST EIGHT STREET",TX,"Voluntary non-profit - Private","Acute Care Hospitals",TRUE
+670083,"Texas General Hospital","2709 HOSPITAL BLVD",TX,Proprietary,"Acute Care Hospitals",TRUE
+450578,"Hemphill County Hospital","1020 S 4TH ST",TX,"Government - Hospital District or Authority","Acute Care Hospitals",TRUE
+490002,"Russell County Medical Center","58 CARROLL STREET",VA,"Voluntary non-profit - Private","Acute Care Hospitals",TRUE
+451352,"Hardeman County Memorial Hospital","402 MERCER ST",TX,"Government - Hospital District or Authority","Critical Access Hospitals",TRUE
+490011,"Bon Secours Depaul Medical Center","150 KINGSLEY LANE",VA,"Voluntary non-profit - Private","Acute Care Hospitals",TRUE
+450658,"Freestone Medical Center","125 NEWMAN ST",TX,"Voluntary non-profit - Private","Acute Care Hospitals",TRUE
+450638,"Houston Northwest Medical Center","710 CYPRESS CREEK PARKWAY",TX,Proprietary,"Acute Care Hospitals",TRUE
+450661,"Odessa Regional Medical Center","520 E 6TH STREET",TX,Proprietary,"Acute Care Hospitals",TRUE
+491300,"Bath Community Hospital","106 PARK DRIVE PO DRAWER Z",VA,"Voluntary non-profit - Private","Critical Access Hospitals",TRUE
+521300,"Ministry Eagle River Memorial Hospital","201 HOSPITAL ROAD",WI,"Voluntary non-profit - Private","Critical Access Hospitals",TRUE
+471304,"North Country Hospital And Health Center","189 PROUTY DRIVE",VT,"Voluntary non-profit - Private","Critical Access Hospitals",TRUE
+451300,"Parmer County Community Hospital","1307 CLEVELAND STREET",TX,"Voluntary non-profit - Private","Critical Access Hospitals",TRUE
+450447,"Navarro Regional Hospital","3201 WEST HIGHWAY 22",TX,"Voluntary non-profit - Other","Acute Care Hospitals",TRUE
+453316,"Childrens Medical Center Plano","7601 PRESTON ROAD",TX,"Voluntary non-profit - Private",Childrens,TRUE
+521302,"Mayo Clinic Health System Oakridge","13025 8TH ST",WI,"Voluntary non-profit - Other","Critical Access Hospitals",TRUE
+450163,"Christus Spohn Hospital Kleberg","1311 EAST GENERAL CAVAZOS BLVD",TX,"Voluntary non-profit - Private","Acute Care Hospitals",TRUE
+500139,"Capital Medical Center","3900 CAPITAL MALL DR SW",WA,"Voluntary non-profit - Private","Acute Care Hospitals",TRUE
+490043,"Inova Loudoun Hospital","44045 RIVERSIDE PARKWAY",VA,"Voluntary non-profit - Private","Acute Care Hospitals",TRUE
+450597,"Cuero Community Hospital","2550 N ESPLANADE",TX,"Government - Hospital District or Authority","Acute Care Hospitals",TRUE
+520100,"Beloit Memorial Hospital","1969 W HART RD",WI,"Voluntary non-profit - Private","Acute Care Hospitals",TRUE
+521339,"Good Samaritan Health Center","601 S CENTER AVE",WI,"Voluntary non-profit - Church","Critical Access Hospitals",TRUE
+670085,"Texas Health Harris Methodist Hospital Alliance","10864 TEXAS HEALTH TRAIL",TX,"Voluntary non-profit - Private","Acute Care Hospitals",TRUE
+670075,"St Luke's Hospital At The Vintage","20171 CHASEWOOD PARK DRIVE",TX,Proprietary,"Acute Care Hospitals",TRUE
+450844,"Houston Methodist Willowbrook Hospital","18220 TOMBALL PARKWAY",TX,"Voluntary non-profit - Private","Acute Care Hospitals",TRUE
+450135,"Texas Health Harris Methodist Fort Worth","1301 PENNSYLVANIA AVENUE",TX,"Voluntary non-profit - Church","Acute Care Hospitals",TRUE
+501333,"Kittitas Valley Community Hospital","603 SOUTH CHESTNUT",WA,"Government - Hospital District or Authority","Critical Access Hospitals",TRUE
+450152,"Metroplex Hospital","2201 S CLEAR CREEK ROAD",TX,"Voluntary non-profit - Private","Acute Care Hospitals",TRUE
+520107,"Holy Family Memorial","2300 WESTERN AVE",WI,"Voluntary non-profit - Other","Acute Care Hospitals",TRUE
+451311,"Sweeny Community Hospital","305 NORTH MCKINNEY",TX,"Government - Hospital District or Authority","Critical Access Hospitals",TRUE
+670058,"Emerus Hospital","16000 SOUTHWEST FREEWAY",TX,Proprietary,"Acute Care Hospitals",TRUE
+510031,"St Francis Hospital","333 LAIDLEY ST",WV,Proprietary,"Acute Care Hospitals",TRUE
+460030,"Ashley Regional Medical Center","150 WEST 100 NORTH",UT,Proprietary,"Acute Care Hospitals",TRUE
+491304,"Carilion Stonewall Jackson Hospital","1 HEALTH CIRCLE",VA,"Voluntary non-profit - Private","Critical Access Hospitals",TRUE
+460004,"Mckay Dee Hospital","4401 HARRISON BOULEVARD",UT,"Voluntary non-profit - Private","Acute Care Hospitals",TRUE
+450154,"Val Verde Regional Medical Center","801 BEDELL AVE",TX,"Government - Hospital District or Authority","Acute Care Hospitals",TRUE
+520038,"Aurora Medical Ctr Washington County","1032 E SUMNER ST",WI,"Voluntary non-profit - Private","Acute Care Hospitals",TRUE
+531302,"Memorial Hospital Of Converse County","111 SOUTH 5TH STREET",WY,"Government - Local","Critical Access Hospitals",TRUE
+450292,"Texas Health Presbyterian Hospital Kaufman","850 ED HALL",TX,"Voluntary non-profit - Private","Acute Care Hospitals",TRUE
+501311,"East Adams Rural Hospital","903 SOUTH ADAMS",WA,"Government - Hospital District or Authority","Critical Access Hospitals",TRUE
+530032,"Evanston Regional Hospital","190 ARROWHEAD DR",WY,Proprietary,"Acute Care Hospitals",TRUE
+490084,"Riverside Tappahannock Hospital","618 HOSPITAL ROAD",VA,"Voluntary non-profit - Private","Acute Care Hospitals",TRUE
+451348,"Heart Of Texas Memorial Hospital","2008 NINE ROAD",TX,"Voluntary non-profit - Private","Critical Access Hospitals",TRUE
+450803,"Doctors Hospital Tidwell","510 W TIDWELL",TX,Physician,"Acute Care Hospitals",TRUE
+450498,"Stephens Memorial Hospital","200 SOUTH GENEVA STREET",TX,"Government - Hospital District or Authority","Acute Care Hospitals",TRUE
+501314,"Ocean Beach Hospital","174 FIRST AVENUE NORTH",WA,"Government - Hospital District or Authority","Critical Access Hospitals",TRUE
+670041,"Seton Medical Center Williamson","201 SETON PARKWAY",TX,"Voluntary non-profit - Private","Acute Care Hospitals",TRUE
+450148,"Texas Health Harris Methodist Hospital Cleburne","201 WALLS DRIVE",TX,"Voluntary non-profit - Church","Acute Care Hospitals",TRUE
+670019,"University General Hospital","7501 FANNIN",TX,Proprietary,"Acute Care Hospitals",TRUE
+490077,"Martha Jefferson Hospital","500 MARTHA JEFFERSON DRIVE",VA,"Voluntary non-profit - Private","Acute Care Hospitals",TRUE
+451343,"Electra Memorial Hospital","1207 S BAILEY STREET",TX,"Government - Hospital District or Authority","Critical Access Hospitals",TRUE
+460009,"University Health Care/univ Hospitals And Clinics","50 NORTH MEDICAL DRIVE",UT,"Government - State","Acute Care Hospitals",TRUE
+451378,"Big Bend Regional Medical Center","2600 HIGHWAY 118 NORTH",TX,Proprietary,"Critical Access Hospitals",TRUE
+521359,"Memorial Medical Center","815 N VIRGINIA STREET",TX,"Voluntary non-profit - Private","Critical Access Hospitals",TRUE
+451356,"Memorial Medical Center","815 N VIRGINIA STREET",TX,"Government - Local","Critical Access Hospitals",TRUE
+521330,"Crossing Rivers Health Medical Center","37868 US HWY 18",WI,"Voluntary non-profit - Private","Critical Access Hospitals",TRUE
+520095,"Sauk Prairie Hospital","260 26TH STREET",WI,"Voluntary non-profit - Church","Acute Care Hospitals",TRUE
+450419,"Texas Health Harris Methodist Hospital Azle","108 DENVER TRAIL",TX,"Voluntary non-profit - Church","Acute Care Hospitals",TRUE
+490046,"Sentara Leigh Hospital","830 KEMPSVILLE ROAD",VA,"Voluntary non-profit - Other","Acute Care Hospitals",TRUE
+510024,"Monongalia County General Hospital","1200 JD ANDERSON DR",WV,"Voluntary non-profit - Private","Acute Care Hospitals",TRUE
+451303,"Limestone Medical Center","701 MCCLINTIC DRIVE",TX,"Government - Hospital District or Authority","Critical Access Hospitals",TRUE
+490017,"Bon Secours Maryview Medical Center","3636 HIGH STREET",VA,"Voluntary non-profit - Private","Acute Care Hospitals",TRUE
+451315,"North Runnels Hospital","7821 EAST HIGHWAY 153",TX,"Government - Hospital District or Authority","Critical Access Hospitals",TRUE
+500039,"Harrison Memorial Hospital","2520 CHERRY AVENUE",WA,"Voluntary non-profit - Private","Acute Care Hospitals",TRUE
+450641,"Nocona General Hospital","100 PARK ROAD",TX,"Government - Hospital District or Authority","Acute Care Hospitals",TRUE
+450219,"Baylor Scott & White Medical Center - Llano","200 W OLLIE",TX,"Voluntary non-profit - Private","Acute Care Hospitals",TRUE
+490045,"Novant Health Uva  Prince William Medical Center","8700 SUDLEY RD",VA,"Voluntary non-profit - Private","Acute Care Hospitals",TRUE
+670076,"Baylor Scott And White Surgical Hospital At Sherma","3601 CALAIS DRIVE",TX,Physician,"Acute Care Hospitals",TRUE
+530006,"Sheridan Memorial Hospital","1401 W 5TH ST",WY,"Government - Local","Acute Care Hospitals",TRUE
+450779,"Texas Health Harris Methodist Hospital Southwest F","6100 HARRIS PKWY",TX,"Voluntary non-profit - Private","Acute Care Hospitals",TRUE
+521359,"Memorial Medical Center","1615 MAPLE LANE",WI,"Voluntary non-profit - Private","Critical Access Hospitals",TRUE
+451356,"Memorial Medical Center","1615 MAPLE LANE",WI,"Government - Local","Critical Access Hospitals",TRUE
+521336,"Hayward Area Memorial Hospital","11040 N STATE RD 77",WI,"Voluntary non-profit - Private","Critical Access Hospitals",TRUE
+453306,"Covenant Childrens Hospital","4015 22ND PLACE",TX,"Voluntary non-profit - Private",Childrens,TRUE
+501309,"Providence St Joseph Hospital","500 EAST WEBSTER",WA,"Voluntary non-profit - Church","Critical Access Hospitals",TRUE
+450272,"Central Texas Medical Center","1301 WONDER WORLD DRIVE",TX,"Voluntary non-profit - Private","Acute Care Hospitals",TRUE
+460017,"Brigham City Community Hospital","950 SOUTH MEDICAL DRIVE",UT,Proprietary,"Acute Care Hospitals",TRUE
+520113,"Bay Area Medical Center","3100 SHORE DRIVE",WI,"Voluntary non-profit - Private","Acute Care Hospitals",TRUE
+510086,"Welch Community Hospital","454 MCDOWELL STREET",WV,"Government - State","Acute Care Hospitals",TRUE
+670108,"Baylor Scott & White Medical Center - Marble Falls","810 W HIGHWAY 71",TX,"Voluntary non-profit - Private","Acute Care Hospitals",TRUE
+520027,"Columbia St Marys Hospital Ozaukee","13111 N PORT WASHINGTON RD",WI,"Voluntary non-profit - Church","Acute Care Hospitals",TRUE
+450293,"Frio Regional Hospital","200 S IH 35",TX,"Government - Hospital District or Authority","Acute Care Hospitals",TRUE
+453300,"Cook Childrens Medical Center","801 SEVENTH AVENUE",TX,"Voluntary non-profit - Private",Childrens,TRUE
+521307,"Chippewa Valley Hospital","1220 3RD AVE W",WI,"Voluntary non-profit - Church","Critical Access Hospitals",TRUE
+501325,"Forks Community Hospital","530 BOGACHIEL WAY",WA,"Government - Hospital District or Authority","Critical Access Hospitals",TRUE
+450669,"Medical Center Of Lewisville","500 WEST MAIN STREET",TX,"Voluntary non-profit - Private","Acute Care Hospitals",TRUE
+450856,"South Texas Spine And Surgical Hospital","18600 NORTH HARDY OAK BLVD",TX,Proprietary,"Acute Care Hospitals",TRUE
+490020,"John Randolph Medical Center","411 WEST RANDOLPH ROAD",VA,Proprietary,"Acute Care Hospitals",TRUE
+450656,"Nacogdoches Medical Center","4920 NE STALLINGS DRIVE",TX,"Voluntary non-profit - Other","Acute Care Hospitals",TRUE
+450403,"Medical Center Of Mckinney","4500 MEDICAL CENTER DRIVE",TX,Proprietary,"Acute Care Hospitals",TRUE
+450424,"Houston Methodist San Jacinto Hospital","4401 GARTH ROAD",TX,"Voluntary non-profit - Private","Acute Care Hospitals",TRUE
+450825,"Cornerstone Regional Hospital","2302 CORNERSTONE BOULEVARD",TX,Proprietary,"Acute Care Hospitals",TRUE
+501337,"Lourdes Medical Center","520 N FOURTH AVENUE",WA,"Voluntary non-profit - Church","Critical Access Hospitals",TRUE
+503300,"Seattle Children's Hospital","4800 SAND POINT WAY NE PO BOX C5371",WA,"Voluntary non-profit - Private",Childrens,TRUE
+520071,"Fort Memorial Hospital","611 SHERMAN AVE E",WI,"Voluntary non-profit - Private","Acute Care Hospitals",TRUE
